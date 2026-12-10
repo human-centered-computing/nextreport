@@ -1,6 +1,30 @@
 # NextReport
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**وحدة NextLife.**
+
+**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextReport · وحدة NextLife](assets/module-cover.webp)
+
+## الدور في NextLife
+
+يعرض النتائج المعتمدة مع حماية التفاصيل الخاصة.
+
+### النطاق وتدابير الحماية
+
+تُستخدم المصادر المصرح بها ويُبيَّن نطاق التقرير الزمني وحدوده. ولا تُنشر إلا المعلومات المعتمدة وبمستوى تفاصيل مناسب للجمهور.
+
+![NextReport · مخطط علاقات الوحدة](assets/module-relationships.shared.svg)
+
+*يعرض المخطط علاقات التصميم، ولا يثبت وجود تكامل تشغيلي.*
+
+## الوحدات ذات الصلة
+
+- [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.ar.md) · مساحة مفتوحة لمناقشة الأفكار واختبارها وتحسينها قبل التخطيط.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.ar.md) · يدقّق بصورة مستقلة في الأدلة والإصدارات المعنية، ولا يتخذ قرارات الموافقة.
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.ar.md) · يقيّم المنافع والأضرار التي تلحق بالناس استنادًا إلى الملاحظات والأدلة الأخرى.
+
+## الوثائق الحالية
 
 > تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >

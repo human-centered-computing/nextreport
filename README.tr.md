@@ -1,10 +1,26 @@
 # NextReport
 
-![NextReport: Gizliliği gözeterek raporlar](assets/module-cover.webp)
-
 **NextLife modülü.**
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**Dil seçimi:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextReport: Gizliliği gözeterek raporlar](assets/module-cover.webp)
+
+## NextLife’taki görevi
+
+Paylaşımı onaylanmış bulguları, özel ayrıntıları koruyarak raporlar.
+
+### Kapsam ve güvenceler
+
+Yetkili kaynaklar kullanılır; raporun dönemi ve sınırları belirtilir. Yalnızca paylaşımı onaylanan bilgiler, hedef kitleye uygun ayrıntı düzeyinde yayımlanır.
+
+## İlgili modüller
+
+- [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.tr.md) · Fikirlerin planlama öncesinde tartışıldığı, sınandığı ve geliştirildiği açık bir alandır.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.tr.md) · Kanıtı ve ilgili sürümü bağımsız olarak doğrular; onay kararı vermez.
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.tr.md) · Geri bildirim ve diğer kanıtlarla insanlara sağlanan faydayı ve olası zararları değerlendirir.
+
+## Mevcut dokümantasyon
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 >

@@ -1,10 +1,26 @@
 # NextReport
 
-![NextReport: Erstellt datenschutzgerechte Berichte](assets/module-cover.webp)
-
 **NextLife-Modul.**
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextReport: Erstellt datenschutzgerechte Berichte](assets/module-cover.webp)
+
+## Rolle in NextLife
+
+Berichtet über freigegebene Erkenntnisse, ohne vertrauliche Details offenzulegen.
+
+### Umfang und Schutzmaßnahmen
+
+Nur autorisierte Quellen verwenden und Zeitraum und Grenzen angeben. Nur freigegebene Informationen in einer für die Zielgruppe geeigneten Detailtiefe veröffentlichen.
+
+## Zugehörige Module
+
+- [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.de.md) · Offener Raum, um Ideen vor der Planung zu diskutieren, zu prüfen und zu verbessern.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.de.md) · Prüft Nachweise und die jeweils konkrete Fassung unabhängig. Es trifft keine Freigabeentscheidungen.
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.de.md) · Bewertet anhand von Rückmeldungen und weiteren Nachweisen, welchen Nutzen und welche Schäden Menschen erfahren.
+
+## Vorhandene Dokumentation
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
 >
