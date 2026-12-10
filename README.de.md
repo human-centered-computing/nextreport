@@ -1,5 +1,7 @@
 # NextReport
 
+![NextReport: Erstellt datenschutzgerechte Berichte](assets/module-cover.webp)
+
 **NextLife-Modul.**
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
@@ -9,6 +11,10 @@
 > [Quellspezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextReport/README.de.md) · [Planung und Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextReport)
 
 > **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Modulbeziehungen
+
+![NextReport: Erstellt datenschutzgerechte Berichte. Freigegebene Zusammenfassungen.](assets/module-relationships.de.svg)
 
 ## Repository und Modulabhängigkeiten
 
